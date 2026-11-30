@@ -1626,6 +1626,7 @@ _Public money, public code !_
 - [wakatime](https://wakatime.com/) - Metrics about your programming. See [hakatime](https://github.com/mujx/hakatime) - <Badge type="note" text="open-source" vertical="middle" />
 - [worldtimebuddy](https://www.worldtimebuddy.com/) - Visualize Timezones (ECT, UTC, ...) - <Badge type="info" text="free" vertical="middle" />
 - [xmind](https://www.xmind.net/) - Mind mapping and brainstorming tool - <Badge type="info" text="free" vertical="middle" />
+- [YayPomo](https://yaypomo.com/) - Pomodoro timer with ambient scenes and lo-fi or rain sound. - <Badge type="info" text="free" vertical="middle" />
 
 ### Kanban
 
