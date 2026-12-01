@@ -620,6 +620,7 @@ _Nearly as good as the real thing_
 - [lovecroft](https://github.com/thesephist/lovecroft) - Minimal mailing list manager for static sites, with a simple JSON API - <Badge type="note" text="open-source" vertical="middle" />
 - [netsleuth](https://netsleuth.io/) - Use Chrome's Network Inspector with anything - <Badge type="note" text="open-source" vertical="middle" />
 - [ngrok](https://ngrok.com/) - Spend more time programming. One command for an instant, secure URL to your localhost server through any NAT or firewall. - <Badge type="info" text="free" vertical="middle" />
+- [PdfWord](https://pdfwordtools.pages.dev/ai-design-to-code) - Turn a PDF wireframe or UI design into HTML & CSS code, free with no signup or watermark. - <Badge type="info" text="free" vertical="middle" />
 - [polyfill-service](https://github.com/financial-times/polyfill-service) - Polyfill.io reads the User-Agent header of each request and returns polyfills that are suitable for the requesting browser - <Badge type="note" text="open-source" vertical="middle" />
 - [Portr](https://github.com/amalshaji/portr) - Tunnel solution that allows you to expose local http, tcp or websocket connections to the public internet. Similar to ngrok- <Badge type="note" text="open-source" vertical="middle" />
 - [responsively-app](https://github.com/manojVivek/responsively-app) - Open Source alternative to slashb. It's a modified browser that helps in responsive web development - <Badge type="note" text="open-source" vertical="middle" />
