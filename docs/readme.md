@@ -201,6 +201,8 @@ _Struggling with numbers ? So am i, here are tools to help_
 - [Jsonnet](https://jsonnet.org/) - A data templating language - <Badge type="note" text="open-source" vertical="middle" />
 - [Format JSON Online](https://formatjsononline.com/) - Professional JSON platform with 40+ free tools. Features AI-powered error fixing, API testing, and code generation. -<Badge type="info" text="free" vertical="middle" />
 
+- [Buidl Now!](https://buidlnow.com/) - Browser developer tools: JSON formatter, JSON to YAML/CSV/table converters, JSON path finder, plus 100+ other format, encoding and Ethereum utilities. - <Badge type="note" text="open-source" vertical="middle" />
+
 - [csvkit](https://github.com/wireservice/csvkit) - Command-line utilities for converting and working with CSV files. - <Badge type="note" text="open-source" vertical="middle" />
 - [Docling](https://github.com/docling-project/docling) - Parse and convert documents - including advanced PDF understanding - into structured formats for document-processing pipelines or AI tools and LLMs. - <Badge type="note" text="open-source" vertical="middle" />
 - [MarkItDown](https://github.com/microsoft/markitdown) - Convert files and office documents to Markdown for text-processing workflows or AI tools and LLMs.. - <Badge type="note" text="open-source" vertical="middle" />
