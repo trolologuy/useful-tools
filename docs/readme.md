@@ -1406,6 +1406,7 @@ _Having your own private media? or wondering what do watch tonight?_
 ## Video Editing
 
 - [deface](https://github.com/ORB-HD/deface) - Command-line tool for automatic anonymization of faces in videos or photos (video anonymization) - <Badge type="note" text="open-source" vertical="middle" />
+- [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform (image-to-video, video-to-video, lip sync, AI image editor) with a free tier and developer API. - <Badge type="info" text="free" vertical="middle" /> <Badge type="danger" text="commercial" vertical="middle" />
 - [Revideo](https://github.com/redotvideo/revideo) - Create Videos with Code (programmatic video editing). - <Badge type="note" text="open-source" vertical="middle" />
 
 ## Networking / DNS / Wifi ...
