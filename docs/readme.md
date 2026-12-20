@@ -835,6 +835,7 @@ _Sharing is caring_
 _You know you need a break_
 
 - [0ad](https://play0ad.com/) - Historical Real Time Strategy (RTS) game. As the leader of an ancient civilization, you must gather the resources you need to raise a military force and dominate your enemies. - <Badge type="note" text="open-source" vertical="middle" />
+- [daily japan tea map quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz) - Daily browser geography puzzle where you identify a mystery Japanese tea-growing prefecture on an interactive map using distance, compass direction, and harvest/cultivar clues (no signup). - <Badge type="info" text="free" vertical="middle" />
 - [eti-lan](https://www.eti-lan.xyz/) - P2P Lan Game Launcher useful for LAN parties - <Badge type="info" text="free" vertical="middle" />
 - [fold it](https://fold.it/) - A crowdsourcing computer game enabling you to contribute to important scientific research by folding proteins. - <Badge type="info" text="free" vertical="middle" />
 - [geoguessr](https://www.geoguessr.com/) - Guess the country from a google street view perspective.
