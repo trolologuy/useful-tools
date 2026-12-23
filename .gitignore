@@ -1,3 +1,6 @@
 node_modules
 to-add.md
 **/.DS_Store
+docs/.vuepress/.temp
+docs/.vuepress/.cache
+docs/.vuepress/dist
