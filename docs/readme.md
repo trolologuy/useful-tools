@@ -1414,6 +1414,7 @@ _Having your own private media? or wondering what do watch tonight?_
 - [apackets](https://apackets.com/) - Allows to read pcap file and analyze IPv4/IPv6, HTTP, Telnet, FTP, DNS, SSDP, WPA protocols, build map of network structure and nodes activity graph, sniff and analyze network traffic and other pcap data - <Badge type="info" text="free" vertical="middle" />
 - [Auvik](https://www.auvik.com/msp-network-features/) - Tool to manage network infrastructure - <Badge type="danger" text="commercial" vertical="middle" />
 - [bandwhich](https://github.com/imsnif/bandwhich) - CLI utility for displaying current network utilization (bandwith) by process, connection and remote IP/hostname - <Badge type="note" text="open-source" vertical="middle" />
+- [CIDR Calculator](https://jhooq.com/tools/cidr-calculator/) - IPv4 and IPv6 CIDR calculator: usable hosts (classic, AWS, Azure and Google Cloud rules), IP range to CIDR, overlap check, merge and VLSM split - <Badge type="info" text="free" vertical="middle" />
 - [dig online](http://digwebinterface.com/) - Dig, but online - <Badge type="info" text="free" vertical="middle" />
 - [Dns watch](https://dns.watch/) - No Censorship. No Bullshit. Just DNS. - <Badge type="info" text="free" vertical="middle" />
 - [dns-trails](https://securitytrails.com/dns-trails) - The World's Largest Repository of historical DNS data - <Badge type="info" text="free" vertical="middle" />
