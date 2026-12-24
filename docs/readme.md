@@ -1212,6 +1212,7 @@ Since salaries are tough to manage, see an idea of solution with [slite's salary
 - [fluent-reader](https://hyliu.me/fluent-reader/) - Local, cross-platform news aggregator with a fresh look. Bring all your favorite sources with you and read distraction-free. - <Badge type="note" text="open-source" vertical="middle" />
 - [flusio](https://github.com/flusio/flusio) - Aggregate, save and share news links from all over the Web. - <Badge type="note" text="open-source" vertical="middle" />
 - [Lemmy](https://join-lemmy.org/) - Lemmy is similar to sites like Reddit, Lobste.rs, or Hacker News: you subscribe to communities you're interested in, post links and discussions, then vote and comment on them. - <Badge type="note" text="open-source" vertical="middle" />
+- [Moot](https://moot.fyi/social-media-aggregator) - Combine posts from Reddit, X, Bluesky, Instagram and Threads in one browser feed with keyword and author filters. - <Badge type="info" text="free" vertical="middle" />
 - [reederapp](https://reederapp.com/) - your news reader for macOS and iOS - <Badge type="danger" text="commercial" vertical="middle" />
 - [rssfs](https://github.com/dertuxmalwieder/rssfs) - Mount RSS feeds as file systems - <Badge type="note" text="open-source" vertical="middle" />
 - [tt-rss](https://tt-rss.org/) - Web-based news feed (RSS/Atom) reader and aggregator - <Badge type="note" text="open-source" vertical="middle" />
