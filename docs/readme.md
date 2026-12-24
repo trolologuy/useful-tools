@@ -176,6 +176,7 @@ _The thing you use to navigate through the depth of internet_
 
 _Struggling with numbers ? So am i, here are tools to help_
 
+- [Health Vietnam](https://healthvietnam.com/en/tools) - 60 browser-private clinical calculators, 52 health quizzes, 134,700+ Vietnam medical facilities, and a zero-auth read-only Remote MCP (educational reference only). - <Badge type="info" text="free" vertical="middle" />
 - [numbr](https://numbr.dev/) - smart calculator combined with a notepad. - <Badge type="note" text="open-source" vertical="middle" />
 - [Omnicalculator](https://www.omnicalculator.com/statistics) - Calculate Odds, Chi-square, ... without headache - <Badge type="info" text="free" vertical="middle" />
 - [symbolab](https://www.symbolab.com) - An advanced math education tool - <Badge type="info" text="free" vertical="middle" />
