@@ -193,6 +193,7 @@ _Struggling with numbers ? So am i, here are tools to help_
 - [prefect](https://docs.prefect.io/core/) - The easiest way to automate your data. Prefect is the new standard in dataflow automation, trusted to build, run, and monitor millions of data workflows, pipelines and add semantics like retries, logging, dynamic mapping, caching, failure notifications, and more. - <Badge type="note" text="open-source" vertical="middle" />s
 - [re_data](https://github.com/re-data/dbt-re-data) - re_data is a set of tools (dbt macros & models) that helps you with making sure your data pipelines are clean & reliable. - <Badge type="note" text="open-source" vertical="middle" />
 - [WhatTheDuck](https://github.com/incentius-foss/WhatTheDuck) - Run SQL queries on your CSV files in your browser. - <Badge type="note" text="open-source" vertical="middle" />
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based tools for CSV, Excel, Parquet, JSONL and SQLite data files: clean, validate, merge, split, view and convert without signup. - <Badge type="info" text="free" vertical="middle" />
 
 ### JSON
 
