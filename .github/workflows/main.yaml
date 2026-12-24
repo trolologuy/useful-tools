@@ -46,6 +46,8 @@ jobs:
   
   # Deploy job
   deploy:
+    # Pages only accepts main: on a pull request this job failed and every PR showed a red check
+    if: github.event_name != 'pull_request'
     # Add a dependency to the build job
     needs: build
 
