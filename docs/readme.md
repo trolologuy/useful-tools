@@ -64,6 +64,7 @@ _'cause i'm API_
 _This category doesn't need an introduction i guess_
 
 - [arx](https://github.com/jubako/arx) - Store files and directory in an archive. Like tar, but faster and with direct random access. - <Badge type="note" text="open-source" vertical="middle" />
+- [Backrest](https://github.com/garethgeorge/backrest) - Web UI and scheduler for restic backups: plans, retention, browse and restore snapshots, hooks for notifications. - <Badge type="note" text="open-source" vertical="middle" />
 - [Borg](https://github.com/borgbackup/borg) - Deduplicating archiver with compression and authenticated encryption - <Badge type="note" text="open-source" vertical="middle" />
 - [burp](https://burp.grke.org/) - Network backup and restore program. It attempts to reduce network traffic and the amount of space that is used by each backup. - <Badge type="note" text="open-source" vertical="middle" />
 - [ceph](https://ceph.io/en/) - Storage platform - <Badge type="note" text="open-source" vertical="middle" />
@@ -76,15 +77,17 @@ _This category doesn't need an introduction i guess_
 - [edocperso](https://edocperso.fr/) - Store pay slips, invoices, tax assessment and more through collectors that automatically gather your documents. - <Badge type="info" text="free" vertical="middle" />
 - [fogproject](https://github.com/FOGProject/fogproject) - A cloning/imaging solution/rescue suite. FOG can be used to image Windows XP, Vista, Windows 7, Window 8, and Windows 10 PCs using PXE, PartClone, and a Web GUI to tie it together - <Badge type="note" text="open-source" vertical="middle" />
 - [freefilesync](https://freefilesync.org/) - Folder comparison and synchronization software that creates and manages backup copies of all your important files - <Badge type="note" text="open-source" vertical="middle" />
-- [hoarder](https://github.com/hoarder-app/hoarder) - Self-hostable bookmark-everything app with a touch of AI for the data hoarders out there.- <Badge type="note" text="open-source" vertical="middle" />
+- [hoarder](https://github.com/hoarder-app/hoarder) - Renamed to Karakeep in 2025, see [Karakeep](https://github.com/karakeep-app/karakeep) below. - <Badge type="note" text="open-source" vertical="middle" />
+- [Karakeep](https://github.com/karakeep-app/karakeep) - Self-hostable bookmark-everything app (links, notes, images, PDFs) with AI tagging; formerly Hoarder. - <Badge type="note" text="open-source" vertical="middle" />
 - [lodestone](https://github.com/AnalogJ/lodestone/) - Personal Document Archiving (DMS, EDMS for Personal/Home Office use) - <Badge type="note" text="open-source" vertical="middle" />
 - [mackup](https://github.com/lra/mackup) - Keep your application settings in sync (macOS / Linux) - <Badge type="note" text="open-source" vertical="middle" />
 - [monolith](https://github.com/Y2Z/monolith) - CLI tool for saving complete web pages as a single HTML file - <Badge type="note" text="open-source" vertical="middle" />
 - [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - Supercharged version of paperless: scan, index and archive all your physical documents - <Badge type="note" text="open-source" vertical="middle" />
-- [paperless](https://github.com/the-paperless-project/paperless) - Scan, index, and archive all of your paper documents - <Badge type="note" text="open-source" vertical="middle" />
+- [paperless](https://github.com/the-paperless-project/paperless) - Archived in 2021, see paperless-ngx above. - <Badge type="note" text="open-source" vertical="middle" />
 - [papermerge](https://github.com/ciur/papermerge) - Document Management System (DMS) for Scanned Documents - <Badge type="note" text="open-source" vertical="middle" />
 - [phpmyadmin_sql_backup](https://github.com/qubitstream/phpmyadmin_sql_backup) - A Python script to automate SQL dumps via phpMyAdmin's web interface - <Badge type="note" text="open-source" vertical="middle" />
 - [rclone](https://rclone.org/) - A command line program to manage files on cloud storage. Rclone can mount any local, cloud or virtual filesystem as a disk on Windows, macOS, linux and FreeBSD, and also serve these over SFTP, HTTP, WebDAV, FTP and DLNA. - <Badge type="note" text="open-source" vertical="middle" />
+- [restic](https://restic.net/) - Fast, encrypted, deduplicating backups to local disks, SFTP, REST servers and S3-compatible storage. - <Badge type="note" text="open-source" vertical="middle" />
 - [rsync](https://rsync.samba.org/) - An utility that provides fast incremental file transfer that can use rsh, ssh or direct sockets as the transport - <Badge type="note" text="open-source" vertical="middle" />
 - [shallow-backup](https://github.com/alichtman/shallow-backup) - Git-integrated backup tool for macOS and Linux devs. - <Badge type="note" text="open-source" vertical="middle" />
 - [sqlbackup](https://sqlbak.com/) - Backup, monitor and restore databases from the web - <Badge type="info" text="free" vertical="middle" />
@@ -253,6 +256,7 @@ _Doing stuff in real life too?_
 _Make it smart: Home Assistant, integrations, add-ons, cards, and other home-automation tools._
 
 - [ApexCharts Card](https://github.com/RomRider/apexcharts-card) - Advanced ApexCharts visualizations for Home Assistant. - <Badge type="note" text="open-source" vertical="middle" />
+- [ESPHome](https://esphome.io/) - Firmware for ESP32/ESP8266 devices from YAML, with the Device Builder dashboard to compile and update them over the air; integrates natively with Home Assistant. - <Badge type="note" text="open-source" vertical="middle" />
 - [FindMy for Home Assistant](https://github.com/malmeloo/hass-FindMy) - Home Assistant integration for Find My location data. - <Badge type="note" text="open-source" vertical="middle" />
 - [HA Battery Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) - Home Assistant integration for tracking battery-powered device maintenance. - <Badge type="note" text="open-source" vertical="middle" />
 - [Home Assistant Entity Database](https://github.com/theNorr/ha-entity-db) - Entity database tooling for Home Assistant. - <Badge type="note" text="open-source" vertical="middle" />
@@ -1306,6 +1310,7 @@ _Spam Ham_
 _The true question should be: Quis custodiet ipsos custodes?_
 
 - [Beew](https://beew.io/) - The simplest way of scheduling HTTP requests. - <Badge type="info" text="free" vertical="middle" />
+- [Beszel](https://github.com/henrygd/beszel) - Lightweight server monitoring hub: CPU, memory, disk, network and per-container history, S.M.A.R.T. disk health and alerts. - <Badge type="note" text="open-source" vertical="middle" />
 - [bosun](https://bosun.org/) - Monitoring and alerting system by Stack Exchange - <Badge type="note" text="open-source" vertical="middle" />
 - [Cockpit](https://cockpit-project.org/) - Web-based interface for your servers - <Badge type="note" text="open-source" vertical="middle" />
 - [cronhub](https://cronhub.io/) - Cron Monitoring, Get instant alerts when any of your background jobs fail silently or run longer than expected. - <Badge type="info" text="free" vertical="middle" />
@@ -1313,6 +1318,7 @@ _The true question should be: Quis custodiet ipsos custodes?_
 - [dejavu](https://github.com/appbaseio/dejavu) - The Missing Web UI for Elasticsearch: Import, browse and edit data with rich filters and query views, create search UIs visually. - <Badge type="note" text="open-source" vertical="middle" />
 - [ELK - elastic stack](https://www.elastic.co/products) - Search is foundational to a wide variety of experiences — from finding documents to monitoring infrastructure to protecting against security threats. - <Badge type="info" text="free" vertical="middle" />
 - [fluentd](https://www.fluentd.org/) - Data collector for unified logging layer - <Badge type="note" text="open-source" vertical="middle" />
+- [Gatus](https://github.com/TwiN/gatus) - Uptime, DNS and certificate monitoring with a status page, configured entirely in one YAML file (config as code). - <Badge type="note" text="open-source" vertical="middle" />
 - [glances](https://github.com/nicolargo/glances) - Monitoring tool which aims to present a large amount of information through a curses or Web based interface for GNU/Linux, BSD, Mac OS and Windows - <Badge type="note" text="open-source" vertical="middle" />
 - [Grafana](https://grafana.com/) - Analytics and monitoring solution for every database - <Badge type="note" text="open-source" vertical="middle" />
 - [Graylog](https://www.graylog.org/) - Log Management For All it collects, enhances, stores, and analyzes log data. - <Badge type="note" text="open-source" vertical="middle" />
