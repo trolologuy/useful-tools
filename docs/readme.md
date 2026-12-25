@@ -1468,6 +1468,7 @@ _Katsching_
 - [Apollo](https://www.apollo.io/) - Sales and engagement strategy platform - <Badge type="info" text="free" vertical="middle" />
 - [gumroad](https://gumroad.com/) - Self-publishing digital market place platform to sell digital services such as books, memberships, courses and other digital services. - <Badge type="info" text="free" vertical="middle" />
 - [honey](https://www.joinhoney.com/) - helps you find some of the best coupon codes on 30,000+ sites. - <Badge type="info" text="free" vertical="middle" />
+- [HostPilote dated prices](https://www.hostpilote.com/en/hosting-vps-prices) - Hosting, VPS, VPN and storage prices with the date each price was read, its source page, and the renewal price next to the promo price - <Badge type="info" text="free" vertical="middle" />
 - [leanpub](https://leanpub.com/) - Sell ebooks - <Badge type="danger" text="commercial" vertical="middle" />
 - [leanpub](https://leanpub.com/) - Sell ebooks - <Badge type="info" text="free" vertical="middle" />
 - [mazyng](https://mazyng.com/) - Build your brand. Design your future. We help you sell custom merchandise online. - <Badge type="info" text="free" vertical="middle" />
