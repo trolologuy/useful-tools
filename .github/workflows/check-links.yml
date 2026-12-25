@@ -4,11 +4,17 @@ on:
   push:
     branches:
       - main
+    paths:
+      - docs/readme.md
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   check-links:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Checkout the code
         uses: actions/checkout@v4
@@ -16,19 +22,20 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          
-      - name: Install markdown-link-check
-        run: npm install -g markdown-link-check
-      
-      - name: Run Link Check
+          node-version: '22'
+
+      # Many sites block bots (403/429) or time out, so failures are listed in the run summary instead of failing the run.
+      - name: Check the links
         run: |
-          markdown-link-check ${GITHUB_WORKSPACE}/docs/readme.md -p -c ${GITHUB_WORKSPACE}/.github/workflows/link-check-config.json
-        continue-on-error: true # That job helps assess which links might be broken for faster periodic manual review. It shouldn't be a blocker since so many things can block it.
-
-      - name: Finish job
-        if: success() || failure()
-        run: | 
-          echo "The link check is done ✔"
-          echo "Check the output for failures marked with: [✖]\n"
-
+          npx --yes markdown-link-check docs/readme.md -p -c .github/workflows/link-check-config.json > links.log 2>&1 || true
+          cat links.log
+          if ! grep -qE '[0-9]+ links? checked' links.log; then
+            echo "The link checker itself did not run to the end" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          {
+            echo "## Links answering 404, 410 or a server certificate/origin error"
+            grep '✖' links.log | grep -E 'Status: (404|410|52[0-9]|530)' || echo "None"
+            echo "## Other failures (often bot blocking)"
+            grep '✖' links.log | grep -vE 'Status: (404|410|52[0-9]|530)' || echo "None"
+          } >> "$GITHUB_STEP_SUMMARY"

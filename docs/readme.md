@@ -81,8 +81,8 @@ _This category doesn't need an introduction i guess_
 - [mackup](https://github.com/lra/mackup) - Keep your application settings in sync (macOS / Linux) - <Badge type="note" text="open-source" vertical="middle" />
 - [monolith](https://github.com/Y2Z/monolith) - CLI tool for saving complete web pages as a single HTML file - <Badge type="note" text="open-source" vertical="middle" />
 - [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - Supercharged version of paperless: scan, index and archive all your physical documents - <Badge type="note" text="open-source" vertical="middle" />
-- [paperless](https://github.com/the-paperless-project/paperless) - Scan, index, and archive all of your paper documents - <Badge type="note" text="open-source" vertical="middle" />
-- [papermerge](https://github.com/ciur/papermerge) - Document Management System (DMS) for Scanned Documents - <Badge type="note" text="open-source" vertical="middle" />
+- [paperless](https://github.com/the-paperless-project/paperless) - Scan, index, and archive all of your paper documents. Archived, see paperless-ngx above. - <Badge type="note" text="open-source" vertical="middle" />
+- [papermerge](https://github.com/ciur/papermerge) - Document Management System (DMS) for Scanned Documents. Archived, continued as [papermerge-core](https://github.com/papermerge/papermerge-core). - <Badge type="note" text="open-source" vertical="middle" />
 - [phpmyadmin_sql_backup](https://github.com/qubitstream/phpmyadmin_sql_backup) - A Python script to automate SQL dumps via phpMyAdmin's web interface - <Badge type="note" text="open-source" vertical="middle" />
 - [rclone](https://rclone.org/) - A command line program to manage files on cloud storage. Rclone can mount any local, cloud or virtual filesystem as a disk on Windows, macOS, linux and FreeBSD, and also serve these over SFTP, HTTP, WebDAV, FTP and DLNA. - <Badge type="note" text="open-source" vertical="middle" />
 - [rsync](https://rsync.samba.org/) - An utility that provides fast incremental file transfer that can use rsh, ssh or direct sockets as the transport - <Badge type="note" text="open-source" vertical="middle" />
@@ -186,10 +186,10 @@ _Struggling with numbers ? So am i, here are tools to help_
 - [croc](https://github.com/schollz/croc) - Easily and securely send things from one computer to another 🐊 📦. - <Badge type="note" text="open-source" vertical="middle" />
 - [datacater](https://datacater.io/) - Integrate your data systems with streaming data pipelines - <Badge type="info" text="free" vertical="middle" />
 - [dbt](https://docs.getdbt.com/docs/introduction) - dbt (data build tool) enables analytics engineers to transform data in their warehouses by simply writing select statements. dbt handles turning these select statements into tables and views. - <Badge type="note" text="open-source" vertical="middle" />
-- [facebook-delete](https://github.com/marcelja/facebook-delete) - Clean up a facebook account without deleting the entire account. - <Badge type="note" text="open-source" vertical="middle" />
+- [facebook-delete](https://github.com/marcelja/facebook-delete) - Clean up a facebook account without deleting the entire account. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [garage](https://garagehq.deuxfleurs.fr/) - Distributed storage service to host a website, store media, have a backup target. Can be self-hosted. - <Badge type="note" text="open-source" vertical="middle" />
 - [jitsu](https://github.com/jitsucom/jitsu) - High-performance data collection service. - <Badge type="note" text="open-source" vertical="middle" />
-- [minio](https://github.com/minio/minio) - Multi-Cloud ☁️ Object Storage. - <Badge type="note" text="open-source" vertical="middle" />
+- [minio](https://github.com/minio/minio) - Multi-Cloud ☁️ Object Storage. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [prefect](https://docs.prefect.io/core/) - The easiest way to automate your data. Prefect is the new standard in dataflow automation, trusted to build, run, and monitor millions of data workflows, pipelines and add semantics like retries, logging, dynamic mapping, caching, failure notifications, and more. - <Badge type="note" text="open-source" vertical="middle" />s
 - [re_data](https://github.com/re-data/dbt-re-data) - re_data is a set of tools (dbt macros & models) that helps you with making sure your data pipelines are clean & reliable. - <Badge type="note" text="open-source" vertical="middle" />
 - [WhatTheDuck](https://github.com/incentius-foss/WhatTheDuck) - Run SQL queries on your CSV files in your browser. - <Badge type="note" text="open-source" vertical="middle" />
@@ -252,7 +252,7 @@ _Doing stuff in real life too?_
 
 _Make it smart: Home Assistant, integrations, add-ons, cards, and other home-automation tools._
 
-- [ApexCharts Card](https://github.com/RomRider/apexcharts-card) - Advanced ApexCharts visualizations for Home Assistant. - <Badge type="note" text="open-source" vertical="middle" />
+- [ApexCharts Card](https://github.com/RomRider/apexcharts-card) - Advanced ApexCharts visualizations for Home Assistant. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [FindMy for Home Assistant](https://github.com/malmeloo/hass-FindMy) - Home Assistant integration for Find My location data. - <Badge type="note" text="open-source" vertical="middle" />
 - [HA Battery Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) - Home Assistant integration for tracking battery-powered device maintenance. - <Badge type="note" text="open-source" vertical="middle" />
 - [Home Assistant Entity Database](https://github.com/theNorr/ha-entity-db) - Entity database tooling for Home Assistant. - <Badge type="note" text="open-source" vertical="middle" />
@@ -311,7 +311,7 @@ _Code quality and standarts should be enforced more often, that's for sure! Whic
 - [deep_translator](https://github.com/nidhaloff/deep_translator) - A tool to translate between different languages in a simple way using multiple translators.
 - [progress](https://github.com/verigak/progress) - Easy to use progress bars for Python - <Badge type="note" text="open-source" vertical="middle" />
 - [Pylint](https://github.com/PyCQA/pylint) - A Python static code analysis tool (linter) which looks for programming errors, helps enforcing a coding standard, sniffs for code smells and offers simple refactoring suggestions. - <Badge type="note" text="open-source" vertical="middle" />
-- [python-package-template](https://github.com/TezRomacH/python-package-template) - 🚀 Your next Python package needs a bleeding-edge project structure. - <Badge type="note" text="open-source" vertical="middle" />
+- [python-package-template](https://github.com/TezRomacH/python-package-template) - 🚀 Your next Python package needs a bleeding-edge project structure. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [python-progressbar](https://github.com/WoLpH/python-progressbar) - A progress bar for Python 2 and Python 3 - <Badge type="note" text="open-source" vertical="middle" />
 - [pythondialog](https://pypi.org/project/pythondialog/) - A Python interface to the UNIX dialog utility and mostly-compatible programs - <Badge type="note" text="open-source" vertical="middle" />
 - [Simpdf](https://github.com/shashanoid/Simpdf) - Simple PDF text editor - <Badge type="note" text="open-source" vertical="middle" />
@@ -493,7 +493,7 @@ _Reinventing the wheel can be fun but just in case you just don't feel like it, 
 - [CodyHouse](https://github.com/CodyHouse/codyhouse-framework) - A lightweight front-end framework for building accessible, bespoke interfaces. Allows to design a web page (kinda wireframe deluxe). - <Badge type="note" text="open-source" vertical="middle" />
 - [cosmopolitan](https://github.com/jart/cosmopolitan) - Makes C a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. - <Badge type="note" text="open-source" vertical="middle" />
 - [dark-mode-switch](https://github.com/coliff/dark-mode-switch) - Add a dark-mode theme toggle with a Bootstrap Custom Switch - <Badge type="note" text="open-source" vertical="middle" />
-- [dashboard](https://github.com/phntxx/dashboard) - A nice and simple dashboard / landing page inspired by SUI. - <Badge type="note" text="open-source" vertical="middle" />
+- [dashboard](https://github.com/phntxx/dashboard) - A nice and simple dashboard / landing page inspired by SUI. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [Dashing](http://dashing.io/) - Dashboard framework - <Badge type="note" text="open-source" vertical="middle" />
 - [DashMachine](https://github.com/rmountjoy92/DashMachine) - Another web application bookmark dashboard, with fun features. - <Badge type="note" text="open-source" vertical="middle" />
 - [datatables](https://datatables.net/) - jQuery plug-in that adds advanced features to any HTML table (pagination, search, ordering, sorting, themes, ... ) - <Badge type="info" text="free" vertical="middle" />
@@ -513,7 +513,7 @@ _Reinventing the wheel can be fun but just in case you just don't feel like it, 
 - [Nprogress](https://github.com/rstacruz/nprogress) - Slim progress bars like on YouTube, Medium, etc - <Badge type="note" text="open-source" vertical="middle" />
 - [rabbitmq](https://www.rabbitmq.com/) - Message Broker - <Badge type="note" text="open-source" vertical="middle" />
 - [Socket](https://socket.io/) - Socket.IO enables real-time, bidirectional and event-based communication. It works on every platform, browser or device, focusing equally on reliability and speed. - <Badge type="note" text="open-source" vertical="middle" />
-- [sui](https://github.com/jeroenpardon/sui) - A startpage for your server and / or new tab page - <Badge type="note" text="open-source" vertical="middle" />
+- [sui](https://github.com/jeroenpardon/sui) - A startpage for your server and / or new tab page. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [yeoman](https://github.com/yeoman/yeoman) - A set of tools for automating development workflow - <Badge type="note" text="open-source" vertical="middle" />
 
 ### CSS
@@ -600,7 +600,7 @@ shape divider. - <Badge type="info" text="free" vertical="middle" />
 - [gridsome](https://gridsome.org/) - Build modern websites, apps & PWAs that are fast by default 🚀 - <Badge type="note" text="open-source" vertical="middle" />
 - [nuxtjs](https://nuxtjs.org/) - Similar to next.js, but with Vue.js - <Badge type="note" text="open-source" vertical="middle" />
 - [vue JS](https://github.com/vuejs/vue) - A progressive, incrementally-adoptable JavaScript framework for building UI on the web. - <Badge type="note" text="open-source" vertical="middle" />
-- [vuepress blog theme](https://github.com/z3by/vuepress-theme-modern-blog) - 🤩Modern blog theme for VuePress - <Badge type="note" text="open-source" vertical="middle" />
+- [vuepress blog theme](https://github.com/z3by/vuepress-theme-modern-blog) - 🤩Modern blog theme for VuePress. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 
 ### Fakers
 
@@ -697,12 +697,12 @@ _Because it's always difficult when facing a PEBKAC to tell him to RTFM...when t
 - [Docsify](https://github.com/docsifyjs/docsify/) - A magical documentation site generator - <Badge type="note" text="open-source" vertical="middle" />
 - [Document 360](https://document360.com/features/) - Another Knowledge Base - <Badge type="danger" text="commercial" vertical="middle" />
 - [Docusaurus](https://github.com/facebook/Docusaurus) - Easy to maintain open source documentation websites - <Badge type="note" text="open-source" vertical="middle" />
-- [Docute](https://github.com/egoist/docute) - Effortless documentation, done right. Markdown + vue - <Badge type="note" text="open-source" vertical="middle" />
+- [Docute](https://github.com/egoist/docute) - Effortless documentation, done right. Markdown + vue. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [freeze](https://github.com/charmbracelet/freeze) - Generate images of code and terminal output. - <Badge type="note" text="open-source" vertical="middle" />
 - [gitbook](https://www.gitbook.com/) - Document Everything! A modern documentation platform where teams can document everything from products to internal knowledge-bases and APIs - <Badge type="info" text="free" vertical="middle" />
 - [glean](https://www.glean.com/features) - Searches across all your company’s apps. It understands context, language, behavior, and relationships with others, to find personalized answers to your questions—instantly. - <Badge type="danger" text="commercial" vertical="middle" />
 - [guru](https://www.getguru.com/) - Company wiki that works in your workflow. Helps capture all of your company’s info & expertise and creates a single source of truth - <Badge type="info" text="free" vertical="middle" />
-- [Knowledge Repo](https://github.com/airbnb/knowledge-repo) - A next-generation curated knowledge sharing platform for data scientists and other technical professions. - <Badge type="note" text="open-source" vertical="middle" />
+- [Knowledge Repo](https://github.com/airbnb/knowledge-repo) - A next-generation curated knowledge sharing platform for data scientists and other technical professions. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [logseq](https://logseq.com/) - Platform for knowledge management and collaboration. - <Badge type="note" text="open-source" vertical="middle" />
 - [Mediawiki](https://www.mediawiki.org) - The wiki system that powers Wikipedia - <Badge type="note" text="open-source" vertical="middle" />
 - [MKdocs](http://www.mkdocs.org/) - Fast, simple and static site generator based on Markdown - <Badge type="note" text="open-source" vertical="middle" />
@@ -710,7 +710,7 @@ _Because it's always difficult when facing a PEBKAC to tell him to RTFM...when t
 - [notion](https://www.notion.so/product) - note taking / wiki app, can be extended with [super](https://super.so/builder) - <Badge type="info" text="free" vertical="middle" />
 - [Nuclino](https://www.nuclino.com/) - Another wiki - <Badge type="info" text="free" vertical="middle" />
 - [opengist](https://github.com/thomiceli/opengist) - Similar to GitHub Gist or pastebin, but open-source and can be self-hosted. - <Badge type="note" text="open-source" vertical="middle" />
-- [Orchid](https://github.com/orchidhq/Orchid) - Build and deploy beautiful documentation sites that grow with you - <Badge type="note" text="open-source" vertical="middle" />
+- [Orchid](https://github.com/orchidhq/Orchid) - Build and deploy beautiful documentation sites that grow with you. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [organigram](https://github.com/proshoumma/organigram) - A JSON based tree structure with drag and drop functionally to re-arrange the tree. - <Badge type="note" text="open-source" vertical="middle" />
 - [orgchart](https://github.com/dabeng/vue-orgchart) - A simple and direct organization chart made with vue (also available for angular, react, jQuery ...)- <Badge type="note" text="open-source" vertical="middle" />
 - [Outline](https://www.getoutline.com/) - Wiki and knowledge base with slack integration. Supports markdown. - <Badge type="note" text="open-source" vertical="middle" />
@@ -721,7 +721,7 @@ _Because it's always difficult when facing a PEBKAC to tell him to RTFM...when t
 - [Rmarkdown](https://github.com/rstudio/rmarkdown) - Create dynamic analysis documents that combine code, rendered output (such as figures), and prose. - <Badge type="note" text="open-source" vertical="middle" />
 - [rootnroll](https://welcome.rootnroll.com/) - Interactive playground in a browser for your GitHub projectGet an isolated environment with your software ready to be played with - <Badge type="info" text="free" vertical="middle" />
 - [Slab](https://slab.com/) - Knowledge base with several external integrations. - <Badge type="info" text="free" vertical="middle" />
-- [Slate](https://github.com/slatedocs/slate) - Create beautiful, intelligent, responsive API documentation - <Badge type="note" text="open-source" vertical="middle" />
+- [Slate](https://github.com/slatedocs/slate) - Create beautiful, intelligent, responsive API documentation. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [Slite](https://slite.com/) - Wiki with several external integrations - <Badge type="info" text="free" vertical="middle" />
 - [Sphinx](http://www.sphinx-doc.org/en/stable/index.html) - Documentation builder, especially usefull for source code - <Badge type="note" text="open-source" vertical="middle" />
 - [Stackoverflow Teams](https://stackoverflow.com/teams/) - Knowledge management, Q&A & collaboration solution that technologists already trust - <Badge type="info" text="free" vertical="middle" />
@@ -817,7 +817,7 @@ _Sharing is caring_
 - [piknik](https://github.com/jedisct1/piknik) - Copy/paste anything over the network. - <Badge type="note" text="open-source" vertical="middle" />
 - [Plik](https://plik.root.gg) Plik is a scalable & friendly temporary file upload system ( wetransfer like ) in golang. - <Badge type="note" text="open-source" vertical="middle" />
 - [Radarr](https://github.com/Radarr/Radarr) - Helps automatically downloading movies via Usenet and BitTorrent. - <Badge type="note" text="open-source" vertical="middle" />
-- [requestrr](https://github.com/darkalfx/requestrr) - A chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat. - <Badge type="note" text="open-source" vertical="middle" />
+- [requestrr](https://github.com/darkalfx/requestrr) - A chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [send](https://send.firefox.com/) - Simple, private file sharing from the makers of Firefox- <Badge type="note" text="open-source" vertical="middle" />
 - [Sonarr](https://github.com/Sonarr/Sonarr) - Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. - <Badge type="note" text="open-source" vertical="middle" />
 - [streamrip](https://github.com/nathom/streamrip) - A scriptable music downloader for Qobuz, Tidal, SoundCloud, and Deezer. - <Badge type="note" text="open-source" vertical="middle" />
@@ -963,7 +963,7 @@ _When you don't know where to start, that's probably the right place_
 
 _Tired of using the terminal?_
 
-- [i3wm](https://i3wm.org/) - Tiling window manager, very helpful when using several terminals. See [i3-gaps](https://github.com/Airblader/i3) for an alternative. - <Badge type="note" text="open-source" vertical="middle" />
+- [i3wm](https://i3wm.org/) - Tiling window manager, very helpful when using several terminals. Includes the gaps feature of the former [i3-gaps](https://github.com/Airblader/i3) fork (archived). - <Badge type="note" text="open-source" vertical="middle" />
 - [material-ui](https://material-ui.com/) - React components for faster and easier web development. Build your own design system, or start with Material Design. - <Badge type="note" text="open-source" vertical="middle" />
 - [openchakra](https://github.com/premieroctet/openchakra) - Full-featured visual editor and code generator for React using Chakra UI - <Badge type="note" text="open-source" vertical="middle" />
 - [Rectangle](https://github.com/rxhanson/Rectangle) - Rectangle is a window management app for macOS based on Spectacle, written in Swift. - <Badge type="note" text="open-source" vertical="middle" />
@@ -986,7 +986,7 @@ _Whatever you do, don't be one_
 - [gitignore collection](https://github.com/github/gitignore) - A collection of useful .gitignore templates - <Badge type="note" text="open-source" vertical="middle" />
 - [gitignore](https://www.gitignore.io/) - Create useful .gitignore files for your project - <Badge type="note" text="open-source" vertical="middle" />
 - [gitpod](https://www.gitpod.io/self-hosted/) - Take Control of Your Source Code. Also works with Visual Studio Code. - <Badge type="info" text="free" vertical="middle" />
-- [glab](https://github.com/profclems/glab) - GitLab CLI tool - <Badge type="note" text="open-source" vertical="middle" />
+- [glab](https://github.com/profclems/glab) - GitLab CLI tool. Archived, now the official [GitLab CLI](https://gitlab.com/gitlab-org/cli). - <Badge type="note" text="open-source" vertical="middle" />
 - [gource](https://github.com/acaudwell/Gource) - software version control visualization - <Badge type="note" text="open-source" vertical="middle" />
 - [notifier-for-github](https://github.com/sindresorhus/notifier-for-github) - Get notified about new GitHub notifications - <Badge type="note" text="open-source" vertical="middle" />
 - [prs](https://github.com/dhth/prs) - Stay updated on pull requests from your terminal. - <Badge type="note" text="open-source" vertical="middle" />
@@ -1072,7 +1072,7 @@ _I'm a creep_
 - [betafaceapi](https://www.betafaceapi.com/demo.html) - A face detection and face recognition web service - <Badge type="info" text="free" vertical="middle" />
 - [finder](https://finder.app/) - Find mail addresses linked to a domain - <Badge type="info" text="free" vertical="middle" />
 - [first-order-model](https://github.com/AliaksandrSiarohin/first-order-model) - Deepfake - <Badge type="note" text="open-source" vertical="middle" />
-- [LLocalSearch](https://github.com/nilsherzig/LLocalSearch) - Locally running search aggregator using LLM Agents. The user can ask a question and the system will use a chain of LLMs to find the answer. - <Badge type="note" text="open-source" vertical="middle" />
+- [LLocalSearch](https://github.com/nilsherzig/LLocalSearch) - Locally running search aggregator using LLM Agents. The user can ask a question and the system will use a chain of LLMs to find the answer. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [meilisearch](https://www.meilisearch.com/) - Fast, Relevant, and Typo-Tolerant Search Engine - <Badge type="note" text="open-source" vertical="middle" />
 - [phototagger](http://www.phototagger.org/) - Helps tagging pictures - <Badge type="info" text="free" vertical="middle" />
 - [pictriev](http://www.pictriev.com/) - Gives attributes to pictures in percentages - <Badge type="info" text="free" vertical="middle" />
@@ -1202,7 +1202,7 @@ Since salaries are tough to manage, see an idea of solution with [slite's salary
 
 ## Robotic Process Automation (RPA)
 
-- [roro](https://github.com/arviedelgado/roro) - RPA Software for windows - <Badge type="note" text="open-source" vertical="middle" />
+- [roro](https://github.com/arviedelgado/roro) - RPA Software for windows. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [TagUI](https://github.com/kelaberetiv/TagUI) - Command-line tool for digital process automation (RPA) - <Badge type="note" text="open-source" vertical="middle" />
 - [taskt](https://github.com/saucepleez/taskt) - Build and design process automation without needing to write application code (for windows). - <Badge type="note" text="open-source" vertical="middle" />
 
@@ -1372,7 +1372,7 @@ _Having your own private media? or wondering what do watch tonight?_
 - [mydramalist](https://mydramalist.com/) - MyDramaList.com is a community-based project which provides Asian drama & movie fans a site where they can create their very own drama watchlist. - <Badge type="info" text="free" vertical="middle" />
 - [mythtv](https://www.mythtv.org/) - A digital video recorder (DVR) - <Badge type="note" text="open-source" vertical="middle" />
 - [Plex](https://plex.tv) - Plex brings together all the media that matters to you. Your personal collection will look beautiful alongside stellar streaming content. - <Badge type="info" text="free" vertical="middle" />
-- [subsync](https://github.com/sc0ty/subsync) - Automatic movie subtitle synchronization tool. - <Badge type="note" text="open-source" vertical="middle" />
+- [subsync](https://github.com/sc0ty/subsync) - Automatic movie subtitle synchronization tool. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [WatchSomething](https://github.com/pstevovski/WatchSomething/) - No idea what to watch ? Find movies or tv shows to watch instantly, or store them in lists for later ! - <Badge type="note" text="open-source" vertical="middle" />
 
 ### Plex-related
@@ -1428,7 +1428,7 @@ _Having your own private media? or wondering what do watch tonight?_
 - [opnsense](https://opnsense.org/) - OPNsense is a FreeBSD-based firewall and routing software - <Badge type="note" text="open-source" vertical="middle" />
 - [phpipam](https://phpipam.net/) - Web IP address management application (IPAM) - <Badge type="note" text="open-source" vertical="middle" />
 - [redirection](https://redirection.io/) - HTTP redirection manager (SEO) - <Badge type="info" text="free" vertical="middle" />
-- [speedtest-cli](https://github.com/sivel/speedtest-cli) - Test your internet bandwidth via the cli. It uses speedtest.net - <Badge type="note" text="open-source" vertical="middle" />
+- [speedtest-cli](https://github.com/sivel/speedtest-cli) - Test your internet bandwidth via the cli. It uses speedtest.net. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [speedtest](https://www.speedtest.net/) - Test your internet connection's speed - <Badge type="info" text="free" vertical="middle" />
 - [spotipo](https://www.spotipo.com/) - Hotspot portal for your existing WiFi router. For using,you will need to have a router that supports Spotipo. - <Badge type="danger" text="commercial" vertical="middle" />
 - [whatsmydns](https://www.whatsmydns.net/) - DNS Propagation Checker - <Badge type="info" text="free" vertical="middle" />
@@ -1509,7 +1509,7 @@ _/dev/random_
 - [lingopie](https://lingopie.com/) - Learn a New Language With Great TV - <Badge type="info" text="free" vertical="middle" />
 - [loki](https://loki.librai.tech/) - Fact-Verification tool. - <Badge type="note" text="open-source" vertical="middle" />
 - [Lukky](https://lukky.app/) - Social Contests Made Easy. Quickly draw winners from the comments on Instagram, Twitter and Facebook! - <Badge type="info" text="free" vertical="middle" />
-- [macos-virtualbox](https://github.com/myspaghetti/macos-virtualbox) - Push-button installer of macOS Catalina, Mojave, and High Sierra guests in Virtualbox for Windows, Linux, and macOS - <Badge type="note" text="open-source" vertical="middle" />
+- [macos-virtualbox](https://github.com/myspaghetti/macos-virtualbox) - Push-button installer of macOS Catalina, Mojave, and High Sierra guests in Virtualbox for Windows, Linux, and macOS. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [Matrix Airfare Search](https://matrix.itasoftware.com/search) - Find flights using the tool airlines use. Alternative to google flights. - <Badge type="info" text="free" vertical="middle" />
 - [maze](https://maze.co/) - Usability tests with dashboards and metrics. - <Badge type="info" text="free" vertical="middle" />
 - [Open Street map](https://www.openstreetmap.org) - OpenStreetMap is the free wiki world map. OpenStreetMap is a map of the world, created by people like you and free to use under an open license. - <Badge type="info" text="free" vertical="middle" />
@@ -1559,15 +1559,15 @@ _Bored of powerpoint?_
 - [big](https://github.com/tmcw/big) - A configuration-free system for creating presentation (powerpoint style) that naturally encourages good style. - <Badge type="note" text="open-source" vertical="middle" />
 - [browserframe](https://browserframe.com/) - Wrap screenshots in browser frames. Supports multiple browsers, operating systems, and themes. - <Badge type="info" text="free" vertical="middle" />
 - [eagle.js](https://github.com/zulko/eagle.js/) - A hackable slideshow framework built with Vue.js - <Badge type="note" text="open-source" vertical="middle" />
-- [fusuma](https://github.com/hiroppy/fusuma) - Markdown and MDX Presentations (supports custom JS, CSS and React) - <Badge type="note" text="open-source" vertical="middle" />
-- [gatsby-starter-deck](https://github.com/fabe/gatsby-starter-deck) - Create presentations using Gatsby, React & Markdown - <Badge type="note" text="open-source" vertical="middle" />
+- [fusuma](https://github.com/hiroppy/fusuma) - Markdown and MDX Presentations (supports custom JS, CSS and React). Archived. - <Badge type="note" text="open-source" vertical="middle" />
+- [gatsby-starter-deck](https://github.com/fabe/gatsby-starter-deck) - Create presentations using Gatsby, React & Markdown. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [gitpitch](https://github.com/gitpitch/gitpitch) - Markdown Presentation Service For Developers - <Badge type="note" text="open-source" vertical="middle" />
-- [Hacker Slides](https://github.com/msoedov/hacker-slides) - A small UI for reveal.js presentations editor form markdown files. (it's selfhosted) - <Badge type="note" text="open-source" vertical="middle" />
+- [Hacker Slides](https://github.com/msoedov/hacker-slides) - A small UI for reveal.js presentations editor form markdown files. (it's selfhosted). Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [keppler](https://github.com/brunosimon/keppler) - Real time code sharing for your lectures and presentations. - <Badge type="note" text="open-source" vertical="middle" />
 - [mdp](https://github.com/visit1985/mdp) - A command-line based markdown presentation tool - <Badge type="note" text="open-source" vertical="middle" />
 - [present](https://github.com/vinayak-mehta/present) - Terminal-based presentation tool with colors and effects - <Badge type="note" text="open-source" vertical="middle" />
 - [presentify](https://presentify.compzets.com/) - macOS menu bar app that helps you give better presentations, online classes, or video tutorials by letting you annotate any screen, highlight your cursor, and more. - <Badge type="danger" text="commercial" vertical="middle" />
-- [reveal-md](https://github.com/webpro/reveal-md) - Reveal JS but for Markdown or YAML (supports custom JS, CSS and export to pdf) - <Badge type="note" text="open-source" vertical="middle" />
+- [reveal-md](https://github.com/webpro/reveal-md) - Reveal JS but for Markdown or YAML (supports custom JS, CSS and export to pdf). Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [reveal.js](https://github.com/hakimel/reveal.js) - The HTML Presentation Framework - <Badge type="note" text="open-source" vertical="middle" />
 - [Showoff Presenter](https://github.com/puppetlabs/showoff) - Slideshow presentation tool that runs as a web application, with audience interactivity features. This means that your audience can follow along in their own browsers, can download supplemental materials, can participate in quizzes or polls, post questions for the presenter, etc. - <Badge type="note" text="open-source" vertical="middle" />
 - [sli.dev](https://sli.dev/) - Presentation Slides for Developers made with vue.js. Compatible with Mermaid. - <Badge type="note" text="open-source" vertical="middle" />
@@ -1621,7 +1621,7 @@ _Public money, public code !_
 - [timingapp](https://timingapp.com/?lang=en) - Automatic and manual time tracking, for the best of both worlds. - <Badge type="danger" text="commercial" vertical="middle" />
 - [todo-cli](https://github.com/francoischalifour/todo-cli) - Command-line tool to manage the Todo lists of your projects - <Badge type="note" text="open-source" vertical="middle" />
 - [todoist](https://todoist.com/fr) - Todo lists - <Badge type="danger" text="commercial" vertical="middle" />
-- [topsi-project-manager](https://github.com/Physiix/topsi-project-manager) - A Desktop Kanban board app. - <Badge type="note" text="open-source" vertical="middle" />
+- [topsi-project-manager](https://github.com/Physiix/topsi-project-manager) - A Desktop Kanban board app. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [untools](https://untools.co/) - Tools for better thinking. Collection of thinking tools and frameworks to help you solve problems, make decisions and understand systems. - <Badge type="info" text="free" vertical="middle" />
 - [wakatime](https://wakatime.com/) - Metrics about your programming. See [hakatime](https://github.com/mujx/hakatime) - <Badge type="note" text="open-source" vertical="middle" />
 - [worldtimebuddy](https://www.worldtimebuddy.com/) - Visualize Timezones (ECT, UTC, ...) - <Badge type="info" text="free" vertical="middle" />
@@ -1630,7 +1630,7 @@ _Public money, public code !_
 ### Kanban
 
 - [kanban](https://github.com/leanlabsio/kanban) - Lean project management Kanban for GitLab - <Badge type="note" text="open-source" vertical="middle" />
-- [react-kanban](https://github.com/markusenglund/react-kanban) - A server-rendered React Kanban app inspired by Trello built with React and Redux. - <Badge type="note" text="open-source" vertical="middle" />
+- [react-kanban](https://github.com/markusenglund/react-kanban) - A server-rendered React Kanban app inspired by Trello built with React and Redux. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [taskcafe](https://github.com/JordanKnott/taskcafe) - Kanban board - <Badge type="note" text="open-source" vertical="middle" />
 - [Wekan](https://github.com/wekan/wekan) - Kanban board (built with Meteor). - <Badge type="note" text="open-source" vertical="middle" />
 
@@ -1663,7 +1663,7 @@ _Ever heard of Stackoverflow ?_
 - [safetywing.com](https://safetywing.com/remote-health/) - Health insurancefor your remote team. - <Badge type="danger" text="commercial" vertical="middle" />
 - [Seashells](https://github.com/anishathalye/seashells) - Pipe output from command-line programs to the web in real-time, even without installing any new software on your machine. - <Badge type="note" text="open-source" vertical="middle" />
 - [Slack](https://slack.com) - A single place for messaging, tools and files - <Badge type="info" text="free" vertical="middle" />
-- [Streamhut](https://github.com/miguelmota/streamhut) - Stream your terminal to web without installing anything. - <Badge type="note" text="open-source" vertical="middle" />
+- [Streamhut](https://github.com/miguelmota/streamhut) - Stream your terminal to web without installing anything. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [Streamyard](https://streamyard.com/) - The easiest way to create professional live streams - <Badge type="info" text="free" vertical="middle" />
 - [Teams](https://products.office.com/en-en/microsoft-teams/free) - Work remotely without feeling remote. - <Badge type="info" text="free" vertical="middle" />
 - [Tixeo](https://www.tixeo.com/) - <Badge type="danger" text="commercial" vertical="middle" />
@@ -1787,7 +1787,7 @@ _One image = 1000 words_
 - [Kap](https://github.com/wulkano/kap) - Screen recorder built with web technology - <Badge type="note" text="open-source" vertical="middle" />
 - [keycastr](https://github.com/keycastr/keycastr) - macOS keystroke visualizer - <Badge type="note" text="open-source" vertical="middle" />
 - [Licecap](https://www.cockos.com/licecap/) - Do a simple screencast in gif format - <Badge type="note" text="open-source" vertical="middle" />
-- [peek](https://github.com/phw/peek) - Simple animated GIF screen recorder with an easy to use interface - <Badge type="note" text="open-source" vertical="middle" />
+- [peek](https://github.com/phw/peek) - Simple animated GIF screen recorder with an easy to use interface. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [pop](https://pop.com/) - Screen sharing, multiplayer control, voice and high-quality video. Perfect for pair programming. - <Badge type="info" text="free" vertical="middle" />
 - [Printimage](https://justine.lol/printimage.html) - Displays image in the terminal - <Badge type="info" text="free" vertical="middle" />
 - [screencast-o-matic](https://screencast-o-matic.com/) - Helps to easily create, edit and communicate with videos and images - <Badge type="info" text="free" vertical="middle" />
@@ -1795,7 +1795,7 @@ _One image = 1000 words_
 - [ScreenshotFramer](https://github.com/IdeasOnCanvas/ScreenshotFramer) - Create localized App Store screenshots - <Badge type="note" text="open-source" vertical="middle" />
 - [snapify](https://github.com/MarconLP/snapify) - Screen recording sharing for absolutely everyone. - <Badge type="note" text="open-source" vertical="middle" />
 - [terminalizer](https://github.com/faressoft/terminalizer) - Record your terminal and generate animated gif images or share a web player - <Badge type="note" text="open-source" vertical="middle" />
-- [termtosvg](https://github.com/nbedos/termtosvg) - Record terminal sessions as SVG animations - <Badge type="note" text="open-source" vertical="middle" />
+- [termtosvg](https://github.com/nbedos/termtosvg) - Record terminal sessions as SVG animations. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 
 ## Scrapping / Parsing
 
@@ -1913,7 +1913,7 @@ _Keep the h4xx0r5 out_
 - [mobaxterm](https://mobaxterm.mobatek.net/) - Enhanced terminal for Windows with X11 server, tabbed SSH client, network tools and much more - <Badge type="info" text="free" vertical="middle" />
 - [mosh](https://mosh.org/#) - Mosh is a replacement for interactive SSH terminals. It's more robust and responsive, especially over Wi-Fi, cellular, and long-distance links. - <Badge type="note" text="open-source" vertical="middle" />
 - [nanorc](https://github.com/scopatz/nanorc) - Improved Syntax Highlighting Files for the Nano text editor - - <Badge type="note" text="open-source" vertical="middle" />
-- [neofetch](https://github.com/dylanaraps/neofetch) - Command-line system information tool - <Badge type="note" text="open-source" vertical="middle" />
+- [neofetch](https://github.com/dylanaraps/neofetch) - Command-line system information tool. Archived, see [fastfetch](https://github.com/fastfetch-cli/fastfetch) for an alternative. - <Badge type="note" text="open-source" vertical="middle" />
 - [Oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh) - Oh My Zsh will not make you a 10x developer...but you may feel like one. - <Badge type="note" text="open-source" vertical="middle" />
 - [shell harden](https://github.com/anordal/shellharden) - A syntax highlighter and a tool to help do things safely in bash - <Badge type="note" text="open-source" vertical="middle" />
 - [simple curses](https://github.com/metal3d/bashsimplecurses) - "Bash simple curses" give you some basic functions to quickly create some windows on you terminal as Xterm, aterm, urxvt... - <Badge type="note" text="open-source" vertical="middle" />
@@ -1984,7 +1984,7 @@ _Automate all the things! ... or at least try to make your life easier_
 - [sharemouse](https://www.sharemouse.com/) - Control multiple computers from a single mouse and keyboard - <Badge type="danger" text="commercial" vertical="middle" />
 - [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - Add a global delay to Command-Q to stop accidental app quits. - <Badge type="note" text="open-source" vertical="middle" />
 - [switch-manager](https://www.doyourdata.com/mac-manager/switch-manager.html) - Simply manage some macOS options from the menu bar - <Badge type="info" text="free" vertical="middle" />
-- [topgrade](https://github.com/r-darwish/topgrade) - Upgrade everything (system, brew, ...). - <Badge type="note" text="open-source" vertical="middle" />
+- [topgrade](https://github.com/r-darwish/topgrade) - Upgrade everything (system, brew, ...). Archived, continued as [topgrade-rs/topgrade](https://github.com/topgrade-rs/topgrade). - <Badge type="note" text="open-source" vertical="middle" />
 - [Total Commander](https://www.ghisler.com/index.htm) - File manager for Windows - <Badge type="info" text="free" vertical="middle" />
 - [trash](https://github.com/sindresorhus/trash) - Move files and directories to the trash - <Badge type="note" text="open-source" vertical="middle" />
 - [typinator](https://www.ergonis.com/products/typinator/) - "types" frequently used text for you (on macOS) - <Badge type="danger" text="commercial" vertical="middle" />
@@ -2141,7 +2141,7 @@ _Ok Siri_
 - [pdf.js](https://github.com/mozilla/pdf.js) - A PDF Reader in JavaScript made by mozilla - <Badge type="note" text="open-source" vertical="middle" />
 - [quilljs](https://quilljs.com/) - WYSIWYG editor built for the modern web. - <Badge type="note" text="open-source" vertical="middle" />
 - [Relaxed](https://github.com/RelaxedJS/ReLaXed) - Create PDF documents interactively using web technologies - <Badge type="note" text="open-source" vertical="middle" />
-- [reor](https://github.com/reorproject/reor) - Private & local AI personal knowledge management app. - <Badge type="note" text="open-source" vertical="middle" />
+- [reor](https://github.com/reorproject/reor) - Private & local AI personal knowledge management app. Archived. - <Badge type="note" text="open-source" vertical="middle" />
 - [Scribus](https://www.scribus.net/) - A page layout / desktop publishing tool - <Badge type="note" text="open-source" vertical="middle" />
 - [shields](https://shields.io/) - Add fancy shields to your github readme pages. - <Badge type="info" text="free" vertical="middle" />
 - [standardnotes](https://standardnotes.org/) - Cross platform and mobile note taking app that is end-to-end (E2E) encrypted. - <Badge type="info" text="free" vertical="middle" />

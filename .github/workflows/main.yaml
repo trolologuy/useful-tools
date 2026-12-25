@@ -11,6 +11,10 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+# Pull requests come from strangers: the build job only ever needs to read the code
+permissions:
+  contents: read
+
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   build:
@@ -24,17 +28,14 @@ jobs:
         with:
           node-version: 26.x
 
-      - name: Install yarn
-        uses: borales/actions-yarn@v5
-        with:
-          cmd: install # runs the `yarn install` command
+      - name: Install dependencies
+        run: npx --yes yarn@1.22.22 install --frozen-lockfile
 
       - name: Build the docs
-        uses: borales/actions-yarn@v5
-        with:
-          cmd: docs:build # runs the `yarn docs:build` command
+        run: npx --yes yarn@1.22.22 docs:build
 
       - name: Upload GitHub Pages artifact
+        if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:
           # Artifact name
@@ -50,6 +51,8 @@ jobs:
     if: github.event_name != 'pull_request'
     # Add a dependency to the build job
     needs: build
+    # The github-pages environment only accepts main; on pull requests this job could only fail
+    if: github.ref == 'refs/heads/main'
 
     # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
     permissions:
