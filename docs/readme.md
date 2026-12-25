@@ -237,6 +237,10 @@ _Good communication is an art, so get the right tools to get it right_
 
 _Converting from one format to another_
 
+- [CadToPage](https://cadtopage.com/) - Opens 2D DXF and some DWG drawings in the browser and exports a fitted A4 raster PDF - <Badge type="info" text="free" vertical="middle" />
+- [Image Format Converter](https://image-format-converter.com/) - Converts one PNG, JPEG or static WebP image to another of the three in the browser - <Badge type="info" text="free" vertical="middle" />
+- [MarkupSprig](https://markupsprig.com/) - Converts XML to JSON or CSV in the browser, with the mapping rules documented - <Badge type="info" text="free" vertical="middle" />
+- [Number Base Converter](https://base-converter.com/) - Converts integers between binary, decimal and hexadecimal, exact beyond 64 bits - <Badge type="info" text="free" vertical="middle" />
 - [Pandoc](http://pandoc.org/) - If you need to convert files from one markup format into another, pandoc is your swiss-army knife - <Badge type="info" text="free" vertical="middle" />
 
 ## Craft
