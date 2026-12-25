@@ -1406,6 +1406,7 @@ _Having your own private media? or wondering what do watch tonight?_
 ## Video Editing
 
 - [deface](https://github.com/ORB-HD/deface) - Command-line tool for automatic anonymization of faces in videos or photos (video anonymization) - <Badge type="note" text="open-source" vertical="middle" />
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Edit, reframe, and caption footage locally through the `ovs` CLI or its MCP server. - <Badge type="note" text="open-source" vertical="middle" />
 - [Revideo](https://github.com/redotvideo/revideo) - Create Videos with Code (programmatic video editing). - <Badge type="note" text="open-source" vertical="middle" />
 
 ## Networking / DNS / Wifi ...
