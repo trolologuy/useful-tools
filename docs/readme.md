@@ -238,6 +238,7 @@ _Good communication is an art, so get the right tools to get it right_
 _Converting from one format to another_
 
 - [Pandoc](http://pandoc.org/) - If you need to convert files from one markup format into another, pandoc is your swiss-army knife - <Badge type="info" text="free" vertical="middle" />
+- [Toolardo Document to Markdown](https://toolardo.com/markdown/document-to-markdown) - Convert supported office documents into Markdown for documentation and AI workflows directly in the browser. - <Badge type="info" text="free" vertical="middle" />
 
 ## Craft
 
