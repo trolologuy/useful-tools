@@ -1395,6 +1395,7 @@ _Having your own private media? or wondering what do watch tonight?_
 
 - [asak](https://github.com/chaosprint/asak) - Cross-platform audio recording/playback CLI tool with TUI, written in Rust - <Badge type="note" text="open-source" vertical="middle" />
 - [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) - macOS audio utility - <Badge type="note" text="open-source" vertical="middle" />
+- [Chroma Studio Calculator](https://haidood.github.io/chroma-release/tools/studio-calc/) - Browser-based BPM-to-ms delay time, LFO Hz rate, reverb pre-delay, and interactive WebAudio 808 note frequency calculator with zero signup. - <Badge type="info" text="free" vertical="middle" />
 - [Festify](https://festify.us/) - Festify lets your guests choose which music should be played using their smartphones (and spotify). - <Badge type="info" text="free" vertical="middle" />
 - [funkwhale](https://www.funkwhale.audio/) - Listen and share music and audio within a decentralized, open network - <Badge type="note" text="open-source" vertical="middle" />
 - [jukebox](https://jukebox.today/) - Social media player that lets you share music across limitless people, devices and speakers, whether they're in the same room or halfway across the world. - <Badge type="info" text="free" vertical="middle" />
