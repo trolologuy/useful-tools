@@ -1407,6 +1407,7 @@ _Having your own private media? or wondering what do watch tonight?_
 
 - [deface](https://github.com/ORB-HD/deface) - Command-line tool for automatic anonymization of faces in videos or photos (video anonymization) - <Badge type="note" text="open-source" vertical="middle" />
 - [Revideo](https://github.com/redotvideo/revideo) - Create Videos with Code (programmatic video editing). - <Badge type="note" text="open-source" vertical="middle" />
+- [SpokesX Video Tools](https://www.spokesx.com/tools) - Ten free browser-local short-form video utilities (9:16 safe-zone previewer, WebVTT/SRT caption pacing checker, script timer, storyboard planner, and ad ROAS calculator) with no login required. - <Badge type="info" text="free" vertical="middle" />
 
 ## Networking / DNS / Wifi ...
 
