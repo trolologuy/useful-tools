@@ -237,6 +237,7 @@ _Good communication is an art, so get the right tools to get it right_
 
 _Converting from one format to another_
 
+- [500Toolbox](https://www.500toolbox.com/) - 500+ free online tools for PDFs, images, video, converters, calculators and developer utilities, plus a free API and MCP server. No sign-up. - <Badge type="info" text="free" vertical="middle" />
 - [Pandoc](http://pandoc.org/) - If you need to convert files from one markup format into another, pandoc is your swiss-army knife - <Badge type="info" text="free" vertical="middle" />
 
 ## Craft
