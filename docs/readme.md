@@ -51,7 +51,7 @@ _'cause i'm API_
 - [hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open source API development ecosystem- <Badge type="note" text="open-source" vertical="middle" />
 - [Linx](https://linx.software) - A low-code development platform to implement, debug and host custom APIs,- <Badge type="danger" text="commercial" vertical="middle" />
 - [Postman](https://www.postman.com/downloads/) - Complete API Development Environment - <Badge type="info" text="free" vertical="middle" />
-- [Postwoman](https://github.com/liyasthomas/postwoman) - A free, fast and beautiful API request builder (web alternative to Postman) - <Badge type="note" text="open-source" vertical="middle" />
+- [Postwoman](https://github.com/liyasthomas/postwoman) - Renamed, see hoppscotch above. - <Badge type="note" text="open-source" vertical="middle" />
 - [public-apis](https://github.com/public-apis/public-apis) - A collective list of free APIs for use in software and web development. - <Badge type="note" text="open-source" vertical="middle" />
 - [Swagger](https://swagger.io/tools/open-source/) - Easy-to-use suite of API developer tools for teams and individuals, enabling development across the entire API lifecycle, from design and documentation, to test and deployment - <Badge type="note" text="open-source" vertical="middle" />
 
@@ -433,8 +433,8 @@ _Who likes to do stuff manually anyway ¯\_(ツ)_/¯_
 ### Browser Automation and tests
 
 - [cypress](https://www.cypress.io/) - Create tests for your modern web applications, debug them visually, and automatically run them in your continuous integration (CI) builds. - <Badge type="danger" text="commercial" vertical="middle" />
-- [nightmare](https://github.com/segmentio/nightmare) - High-level browser automation library from Segment. - <Badge type="note" text="open-source" vertical="middle" />
-- [Phantom JS](https://github.com/ariya/phantomjs) - Scriptable Headless Browser scriptable with JavaScript - <Badge type="note" text="open-source" vertical="middle" />
+- [nightmare](https://github.com/segmentio/nightmare) - Unmaintained, repository no longer available; see playwright below. - <Badge type="note" text="open-source" vertical="middle" />
+- [Phantom JS](https://github.com/ariya/phantomjs) - Archived, see playwright below. - <Badge type="note" text="open-source" vertical="middle" />
 - [playwright](https://github.com/microsoft/playwright) - Framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. - <Badge type="note" text="open-source" vertical="middle" />
 - [selenium](https://github.com/SeleniumHQ/selenium) - A browser automation framework and ecosystem - <Badge type="note" text="open-source" vertical="middle" />
 - [skyvern](https://www.skyvern.com/) - Automate Browser-Based Workflows with AI. - <Badge type="note" text="open-source" vertical="middle" />
@@ -665,10 +665,12 @@ _Make it fast_
 - [Google pagespeed](https://developers.google.com/speed/pagespeed/insights/) - PageSpeed Insights (PSI) reports on the performance of a page on both mobile and desktop devices, and provides suggestions on how that page may be improved. - <Badge type="info" text="free" vertical="middle" />
 - [GTMetrix](https://gtmetrix.com/) -We'll breakdown your page performance in a summarized report: PageSpeed and YSlow scores and Recommendations, Page Load Details (time, size, number of requests), Waterfall, ... - <Badge type="info" text="free" vertical="middle" />
 - [host-tracker](https://www.host-tracker.com/en/ic/check-http) - Run website availability and performance check from different locations - <Badge type="info" text="free" vertical="middle" />
-- [linkchecker](https://github.com/wummel/linkchecker) - Check websites for broken links - <Badge type="note" text="open-source" vertical="middle" />
+- [linkchecker](https://github.com/linkchecker/linkchecker) - Check websites for broken links - <Badge type="note" text="open-source" vertical="middle" />
+- [lychee](https://github.com/lycheeverse/lychee) - Fast link checker for websites and Markdown, written in Rust; runs locally or in CI. - <Badge type="note" text="open-source" vertical="middle" />
 - [Pingdom](https://tools.pingdom.com/) - With Pingdom you can monitor your websites' uptime, performance, and interactions for a better end-user-experience. - <Badge type="info" text="free" vertical="middle" />
 - [redbot](https://redbot.org/) - lint for HTTP resources; it tests protocol correctness, cacheability, content negotiation and more. - <Badge type="info" text="free" vertical="middle" />
 - [Sitespeed.io](https://github.com/sitespeedio/sitespeed.io/) - Helps you monitor, analyze and optimize your website speed and performance - <Badge type="note" text="open-source" vertical="middle" />
+- [Unlighthouse](https://github.com/harlan-zw/unlighthouse) - Runs Google Lighthouse on every page of a site and shows the results in one report. - <Badge type="note" text="open-source" vertical="middle" />
 - [web.dev](https://web.dev/measure/) - See how well your website performs. Then, get tips to improve your user experience. - <Badge type="info" text="free" vertical="middle" />
 - [Webhint](https://webhint.io/) - webhint is a customizable linting tool that helps you improve your site's accessibility, speed, cross-browser compatibility, and more by checking your code for best practices and common errors. - <Badge type="note" text="open-source" vertical="middle" />
 - [Webpagetest](http://www.webpagetest.org/) - Test a website's performance, helfpul waterfall charts - <Badge type="info" text="free" vertical="middle" />
@@ -1060,7 +1062,11 @@ _printf("Hello, World!");_
 - [guetzli](https://github.com/google/guetzli/) - Guetzli is a JPEG encoder that aims for excellent compression density at high visual quality. - <Badge type="note" text="open-source" vertical="middle" />
 - [image-scrubber](https://github.com/everestpipkin/image-scrubber) - A tool for anonymizing photographs taken at protests - <Badge type="note" text="open-source" vertical="middle" />
 - [imageoptim](https://imageoptim.com/) - ImageOptim makes images load faster. Removes bloated metadata. Saves disk space & bandwidth by compressing images without losing quality. - <Badge type="note" text="open-source" vertical="middle" />
+- [jpegoptim](https://github.com/tjko/jpegoptim) - Command-line JPEG optimizer: lossless or with a maximum quality, strips metadata. - <Badge type="note" text="open-source" vertical="middle" />
+- [oxipng](https://github.com/oxipng/oxipng) - Lossless PNG optimizer, written in Rust. - <Badge type="note" text="open-source" vertical="middle" />
 - [piwigo](https://piwigo.org/) - Photo gallery software that helps to manage your photo collection - <Badge type="note" text="open-source" vertical="middle" />
+- [pngquant](https://github.com/kornelski/pngquant) - Lossy PNG compression (palette reduction), often 60-80% smaller files. - <Badge type="note" text="open-source" vertical="middle" />
+- [svgo](https://github.com/svg/svgo) - Node.js tool for optimizing SVG files (the engine behind svgomg). - <Badge type="note" text="open-source" vertical="middle" />
 - [svgomg](https://jakearchibald.github.io/svgomg/) - Helps optimizing SVG images - <Badge type="note" text="open-source" vertical="middle" />
 
 ## Images reverse search / Face search / Search Engines / Image tagging / Deepfake
