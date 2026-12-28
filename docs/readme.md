@@ -868,6 +868,7 @@ _echo "sheep"_
 - [imglarger](https://imglarger.com/) - Enlarge Images Without Losing Quality - <Badge type="info" text="free" vertical="middle" />
 - [invisionapp](https://www.invisionapp.com/) - Digital product design platform, useful for building mockups, designs for websites, ... - <Badge type="info" text="free" vertical="middle" />
 - [JSpaint](https://jspaint.app) - You missed MS Paint? It's back ! - <Badge type="note" text="open-source" vertical="middle" />
+- [Kite](https://kite.new/) - Design canvas you share with your AI agents (hosted MCP) and your team; export HTML, React or Tailwind. - <Badge type="info" text="free" vertical="middle" />
 - [minipic](https://minipic.app/) - Compress images. - <Badge type="info" text="free" vertical="middle" />
 - [natron](https://natrongithub.github.io/) - VFX and Motion Graphics. - <Badge type="note" text="open-source" vertical="middle" />
 - [Nordesource](https://norde.io/) - Crossplatform (linux, widows macOS) SVG Icon manager and editor. Customize entire icon sets to fit your brand. Built for designers, developers, ... . - <Badge type="info" text="free" vertical="middle" />
