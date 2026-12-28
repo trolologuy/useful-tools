@@ -716,6 +716,7 @@ _Because it's always difficult when facing a PEBKAC to tell him to RTFM...when t
 - [Outline](https://www.getoutline.com/) - Wiki and knowledge base with slack integration. Supports markdown. - <Badge type="note" text="open-source" vertical="middle" />
 - [percollate](https://github.com/danburzo/percollate) - 🌐 → 📖 A command-line tool to turn web pages into beautifully formatted PDFs - <Badge type="note" text="open-source" vertical="middle" />
 - [PHPback](http://www.phpback.org/) - Feedback system - <Badge type="note" text="open-source" vertical="middle" />
+- [PzzaDocs](https://github.com/pzzaworks/pzza-docs) - MDX documentation framework for Next.js with client-side search, Mermaid diagrams, KaTeX math and llms.txt output. - <Badge type="note" text="open-source" vertical="middle" />
 - [readthedocs](https://readthedocs.org/) - Documentation server - <Badge type="note" text="open-source" vertical="middle" />
 - [redoc](https://redoc.ly/) - API documentation - <Badge type="info" text="free" vertical="middle" />
 - [Rmarkdown](https://github.com/rstudio/rmarkdown) - Create dynamic analysis documents that combine code, rendered output (such as figures), and prose. - <Badge type="note" text="open-source" vertical="middle" />
