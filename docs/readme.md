@@ -368,6 +368,7 @@ _You will be assimilated_
 
 - [behat](https://docs.behat.org/en/latest/) - Behat is a BDD framework for PHP to help you test business expectations. - <Badge type="note" text="open-source" vertical="middle" />
 - [jestjs](https://jestjs.io/) - JavaScript Testing Framework with a focus on simplicity. It works with projects using: Babel, TypeScript, Node, React, Angular, Vue and more! - <Badge type="note" text="open-source" vertical="middle" />
+- [Keploy](https://keploy.io/) - Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks. - <Badge type="note" text="open-source" vertical="middle" />
 - [majestic](https://github.com/Raathigesh/majestic) - ⚡ Zero config GUI for Jest - <Badge type="note" text="open-source" vertical="middle" />
 
 ## Databases - Related Stuff
