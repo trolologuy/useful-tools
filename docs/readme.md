@@ -1344,7 +1344,7 @@ _The true question should be: Quis custodiet ipsos custodes?_
 
 - [cronitor](https://cronitor.io/) - Instant alerts when your critical background jobs, websites & APIs fail. - <Badge type="danger" text="commercial" vertical="middle" />
 - [healthchecks](https://healthchecks.io/) - Simple and Effective Cron Job Monitoring - <Badge type="info" text="free" vertical="middle" />
-- [Hollowbeat](https://hollowbeat.com/) - Heartbeat monitoring for cron jobs and scheduled workflows (n8n, Make, Zapier); alerts when a run is late, missing or reported as failed. Free plan for 3 watches; Pro $19/month. - <Badge type="info" text="free" vertical="middle" />
+- [Hollowbeat](https://hollowbeat.com/) - Heartbeat monitoring for cron jobs and scheduled workflows (n8n, Make, Zapier); alerts when a run is late, missing or reported as failed. Free plan for 10 watches with email and Slack alerts and the empty-run check on 1 watch; Pro $19/month. - <Badge type="info" text="free" vertical="middle" />
 
 ### Network Mapping
 
