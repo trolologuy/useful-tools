@@ -1308,7 +1308,6 @@ _The true question should be: Quis custodiet ipsos custodes?_
 - [Beew](https://beew.io/) - The simplest way of scheduling HTTP requests. - <Badge type="info" text="free" vertical="middle" />
 - [bosun](https://bosun.org/) - Monitoring and alerting system by Stack Exchange - <Badge type="note" text="open-source" vertical="middle" />
 - [Cockpit](https://cockpit-project.org/) - Web-based interface for your servers - <Badge type="note" text="open-source" vertical="middle" />
-
 - [crontab](https://crontab.guru/) - Quick and simple editor for cron schedule expressions - <Badge type="info" text="free" vertical="middle" />
 - [dejavu](https://github.com/appbaseio/dejavu) - The Missing Web UI for Elasticsearch: Import, browse and edit data with rich filters and query views, create search UIs visually. - <Badge type="note" text="open-source" vertical="middle" />
 - [ELK - elastic stack](https://www.elastic.co/products) - Search is foundational to a wide variety of experiences — from finding documents to monitoring infrastructure to protecting against security threats. - <Badge type="info" text="free" vertical="middle" />
