@@ -1095,6 +1095,7 @@ _I'm a creep_
 
 _Always there for you_
 
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, native IME, and direct LAN/Tailscale connections without cloud relays or accounts. - <Badge type="danger" text="commercial" vertical="middle" />
 - [guacamole](https://guacamole.apache.org/) - Remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH. - <Badge type="note" text="open-source" vertical="middle" />
 
 ## Recruitment / Job searching / Interviews
